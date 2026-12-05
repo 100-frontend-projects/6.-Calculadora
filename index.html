@@ -17,7 +17,7 @@
     <section class="calculadora" aria-label="Calculadora estándar">
       <header class="calculator-header">
         <span class="mode">Estándar</span>
-        <button type="button" class="history-toggle" aria-label="Mostrar historial" aria-controls="history-panel" aria-expanded="true">
+        <button type="button" class="history-toggle" aria-label="Mostrar historial" aria-controls="history-panel" aria-expanded="true" hidden>
           <i class="bx bx-history" aria-hidden="true"></i>
         </button>
       </header>
@@ -75,7 +75,15 @@
       <div class="aside-content">
         <ul class="operations-history" id="history-list"></ul>
       </div>
+
+      <div class="botton-content">
+        <button type="button" class="clear-history" id="clear-history">
+          <i class="bx bx-trash" aria-hidden="true"></i> Limpiar
+        </button>
+      </div>  
     </aside>
   </main>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
